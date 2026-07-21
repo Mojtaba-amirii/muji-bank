@@ -27,12 +27,12 @@
     "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.2.10",
-    "postcss": "^8.5.19",
+    "postcss": "^8.5.21",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.2"
   },
   "overrides": {
-    "postcss": "^8.5.19"
+    "postcss": "^8.5.21"
   },
   "allowScripts": {
     "bufferutil@4.1.0": true,
